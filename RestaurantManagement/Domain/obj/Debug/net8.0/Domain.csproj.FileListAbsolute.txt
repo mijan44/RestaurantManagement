@@ -1,0 +1,12 @@
+D:\E\Restaurant\Pet-Resturant\ResturantManagement\RestaurantManagement\Domain\bin\Debug\net8.0\Domain.deps.json
+D:\E\Restaurant\Pet-Resturant\ResturantManagement\RestaurantManagement\Domain\bin\Debug\net8.0\Domain.dll
+D:\E\Restaurant\Pet-Resturant\ResturantManagement\RestaurantManagement\Domain\bin\Debug\net8.0\Domain.pdb
+D:\E\Restaurant\Pet-Resturant\ResturantManagement\RestaurantManagement\Domain\obj\Debug\net8.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\E\Restaurant\Pet-Resturant\ResturantManagement\RestaurantManagement\Domain\obj\Debug\net8.0\Domain.AssemblyInfoInputs.cache
+D:\E\Restaurant\Pet-Resturant\ResturantManagement\RestaurantManagement\Domain\obj\Debug\net8.0\Domain.AssemblyInfo.cs
+D:\E\Restaurant\Pet-Resturant\ResturantManagement\RestaurantManagement\Domain\obj\Debug\net8.0\Domain.csproj.CoreCompileInputs.cache
+D:\E\Restaurant\Pet-Resturant\ResturantManagement\RestaurantManagement\Domain\obj\Debug\net8.0\Domain.sourcelink.json
+D:\E\Restaurant\Pet-Resturant\ResturantManagement\RestaurantManagement\Domain\obj\Debug\net8.0\Domain.dll
+D:\E\Restaurant\Pet-Resturant\ResturantManagement\RestaurantManagement\Domain\obj\Debug\net8.0\refint\Domain.dll
+D:\E\Restaurant\Pet-Resturant\ResturantManagement\RestaurantManagement\Domain\obj\Debug\net8.0\Domain.pdb
+D:\E\Restaurant\Pet-Resturant\ResturantManagement\RestaurantManagement\Domain\obj\Debug\net8.0\ref\Domain.dll

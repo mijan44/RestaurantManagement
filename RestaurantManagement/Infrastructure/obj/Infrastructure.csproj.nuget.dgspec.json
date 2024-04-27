@@ -1,0 +1,196 @@
+{
+  "format": 1,
+  "restore": {
+    "D:\\E\\Restaurant\\Pet-Resturant\\Source\\ResturantManagement\\RestaurantManagement\\Infrastructure\\Infrastructure.csproj": {}
+  },
+  "projects": {
+    "D:\\E\\Restaurant\\Pet-Resturant\\Source\\ResturantManagement\\RestaurantManagement\\Application\\Application.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\E\\Restaurant\\Pet-Resturant\\Source\\ResturantManagement\\RestaurantManagement\\Application\\Application.csproj",
+        "projectName": "Application",
+        "projectPath": "D:\\E\\Restaurant\\Pet-Resturant\\Source\\ResturantManagement\\RestaurantManagement\\Application\\Application.csproj",
+        "packagesPath": "C:\\Users\\Mia\\.nuget\\packages\\",
+        "outputPath": "D:\\E\\Restaurant\\Pet-Resturant\\Source\\ResturantManagement\\RestaurantManagement\\Application\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\Mia\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "D:\\E\\Restaurant\\Pet-Resturant\\Source\\ResturantManagement\\RestaurantManagement\\Domain\\Domain.csproj": {
+                "projectPath": "D:\\E\\Restaurant\\Pet-Resturant\\Source\\ResturantManagement\\RestaurantManagement\\Domain\\Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.202/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\E\\Restaurant\\Pet-Resturant\\Source\\ResturantManagement\\RestaurantManagement\\Domain\\Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\E\\Restaurant\\Pet-Resturant\\Source\\ResturantManagement\\RestaurantManagement\\Domain\\Domain.csproj",
+        "projectName": "Domain",
+        "projectPath": "D:\\E\\Restaurant\\Pet-Resturant\\Source\\ResturantManagement\\RestaurantManagement\\Domain\\Domain.csproj",
+        "packagesPath": "C:\\Users\\Mia\\.nuget\\packages\\",
+        "outputPath": "D:\\E\\Restaurant\\Pet-Resturant\\Source\\ResturantManagement\\RestaurantManagement\\Domain\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\Mia\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.202/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\E\\Restaurant\\Pet-Resturant\\Source\\ResturantManagement\\RestaurantManagement\\Infrastructure\\Infrastructure.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\E\\Restaurant\\Pet-Resturant\\Source\\ResturantManagement\\RestaurantManagement\\Infrastructure\\Infrastructure.csproj",
+        "projectName": "Infrastructure",
+        "projectPath": "D:\\E\\Restaurant\\Pet-Resturant\\Source\\ResturantManagement\\RestaurantManagement\\Infrastructure\\Infrastructure.csproj",
+        "packagesPath": "C:\\Users\\Mia\\.nuget\\packages\\",
+        "outputPath": "D:\\E\\Restaurant\\Pet-Resturant\\Source\\ResturantManagement\\RestaurantManagement\\Infrastructure\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\Mia\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "D:\\E\\Restaurant\\Pet-Resturant\\Source\\ResturantManagement\\RestaurantManagement\\Application\\Application.csproj": {
+                "projectPath": "D:\\E\\Restaurant\\Pet-Resturant\\Source\\ResturantManagement\\RestaurantManagement\\Application\\Application.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.202/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
