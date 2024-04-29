@@ -1,0 +1,27 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/RestaurantManagement/.vs/ProjectEvaluation/restaurantmanagement.metadata.v7.bin
+/RestaurantManagement/.vs/RestaurantManagement/DesignTimeBuild/.dtbcache.v2
+/RestaurantManagement/.vs/ProjectEvaluation/restaurantmanagement.projects.v7.bin
+*.vsidx
+/RestaurantManagement/.vs/RestaurantManagement/FileContentIndex/8bd761e8-214a-4113-a29c-e68a416a3264.vsidx
+/RestaurantManagement/.vs/RestaurantManagement/FileContentIndex/640e7f2c-b477-42fd-ae81-52cb2016f5ab.vsidx
+/RestaurantManagement/.vs/RestaurantManagement/v17/.suo
+/RestaurantManagement/.vs/RestaurantManagement/v17/DocumentLayout.json
+/RestaurantManagement/Domain/obj/Debug/net8.0/Domain.AssemblyInfoInputs.cache
+/RestaurantManagement/Domain/obj/Debug/net8.0/Domain.AssemblyInfo.cs
+/RestaurantManagement/Domain/obj/Debug/net8.0/Domain.AssemblyInfoInputs.cache
+/RestaurantManagement/.vs/RestaurantManagement/v17/DocumentLayout.json
+/RestaurantManagement/.vs/RestaurantManagement/v17/.suo
+/RestaurantManagement/.vs/RestaurantManagement/FileContentIndex/8bd761e8-214a-4113-a29c-e68a416a3264.vsidx
+/RestaurantManagement/Domain/obj/Debug/net8.0/Domain.AssemblyInfo.cs
+/RestaurantManagement/.vs/RestaurantManagement/FileContentIndex/640e7f2c-b477-42fd-ae81-52cb2016f5ab.vsidx
+/RestaurantManagement/.vs/RestaurantManagement/DesignTimeBuild/.dtbcache.v2
+/RestaurantManagement/.vs/ProjectEvaluation/restaurantmanagement.projects.v7.bin
+/RestaurantManagement/.vs/ProjectEvaluation/restaurantmanagement.metadata.v7.bin
+/RestaurantManagement/Domain/obj/Debug/net8.0/Domain.AssemblyInfoInputs.cache
+/RestaurantManagement/Domain/obj/Debug/net8.0/Domain.AssemblyInfo.cs
+/RestaurantManagement/Domain/obj/Debug/net8.0/Domain.AssemblyInfoInputs.cache
+/RestaurantManagement/Domain/obj/Debug/net8.0/Domain.AssemblyInfo.cs
