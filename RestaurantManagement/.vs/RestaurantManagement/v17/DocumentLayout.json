@@ -1,30 +1,46 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\Self Learning\\Project Development\\ResturantManagement\\RestaurantManagement\\",
+  "WorkspaceRootPath": "D:\\Personal\\Learning\\Project\\ResturantManagement\\RestaurantManagement\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{5255AE18-3CFF-4E2F-AB26-216F5C7A3D92}|Domain\\Domain.csproj|d:\\self learning\\project development\\resturantmanagement\\restaurantmanagement\\domain\\entities\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5255AE18-3CFF-4E2F-AB26-216F5C7A3D92}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{B549348B-A7CD-4232-94CB-8FBC996FAC71}|Presentation\\Presentation.csproj|d:\\personal\\learning\\project\\resturantmanagement\\restaurantmanagement\\presentation\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B549348B-A7CD-4232-94CB-8FBC996FAC71}|Presentation\\Presentation.csproj|solutionrelative:presentation\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5255AE18-3CFF-4E2F-AB26-216F5C7A3D92}|Domain\\Domain.csproj|d:\\self learning\\project development\\resturantmanagement\\restaurantmanagement\\domain\\entities\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5255AE18-3CFF-4E2F-AB26-216F5C7A3D92}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{B549348B-A7CD-4232-94CB-8FBC996FAC71}|Presentation\\Presentation.csproj|d:\\personal\\learning\\project\\resturantmanagement\\restaurantmanagement\\presentation\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B549348B-A7CD-4232-94CB-8FBC996FAC71}|Presentation\\Presentation.csproj|solutionrelative:presentation\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5255AE18-3CFF-4E2F-AB26-216F5C7A3D92}|Domain\\Domain.csproj|d:\\self learning\\project development\\resturantmanagement\\restaurantmanagement\\domain\\entities\\itemcategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5255AE18-3CFF-4E2F-AB26-216F5C7A3D92}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\itemcategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{B549348B-A7CD-4232-94CB-8FBC996FAC71}|Presentation\\Presentation.csproj|d:\\personal\\learning\\project\\resturantmanagement\\restaurantmanagement\\presentation\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B549348B-A7CD-4232-94CB-8FBC996FAC71}|Presentation\\Presentation.csproj|solutionrelative:presentation\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5255AE18-3CFF-4E2F-AB26-216F5C7A3D92}|Domain\\Domain.csproj|d:\\self learning\\project development\\resturantmanagement\\restaurantmanagement\\domain\\entities\\table.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{5255AE18-3CFF-4E2F-AB26-216F5C7A3D92}|Domain\\Domain.csproj|d:\\personal\\learning\\project\\resturantmanagement\\restaurantmanagement\\domain\\entities\\table.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5255AE18-3CFF-4E2F-AB26-216F5C7A3D92}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\table.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5255AE18-3CFF-4E2F-AB26-216F5C7A3D92}|Domain\\Domain.csproj|d:\\self learning\\project development\\resturantmanagement\\restaurantmanagement\\domain\\entities\\waiter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{5255AE18-3CFF-4E2F-AB26-216F5C7A3D92}|Domain\\Domain.csproj|d:\\personal\\learning\\project\\resturantmanagement\\restaurantmanagement\\domain\\entities\\itemcategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5255AE18-3CFF-4E2F-AB26-216F5C7A3D92}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\itemcategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5255AE18-3CFF-4E2F-AB26-216F5C7A3D92}|Domain\\Domain.csproj|d:\\personal\\learning\\project\\resturantmanagement\\restaurantmanagement\\domain\\entities\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5255AE18-3CFF-4E2F-AB26-216F5C7A3D92}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5255AE18-3CFF-4E2F-AB26-216F5C7A3D92}|Domain\\Domain.csproj|d:\\personal\\learning\\project\\resturantmanagement\\restaurantmanagement\\domain\\entities\\waiter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5255AE18-3CFF-4E2F-AB26-216F5C7A3D92}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\waiter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5255AE18-3CFF-4E2F-AB26-216F5C7A3D92}|Domain\\Domain.csproj|d:\\self learning\\project development\\resturantmanagement\\restaurantmanagement\\domain\\entities\\coa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5255AE18-3CFF-4E2F-AB26-216F5C7A3D92}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\coa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{5255AE18-3CFF-4E2F-AB26-216F5C7A3D92}|Domain\\Domain.csproj|d:\\personal\\learning\\project\\resturantmanagement\\restaurantmanagement\\domain\\entities\\supplier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5255AE18-3CFF-4E2F-AB26-216F5C7A3D92}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\supplier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5255AE18-3CFF-4E2F-AB26-216F5C7A3D92}|Domain\\Domain.csproj|d:\\personal\\learning\\project\\resturantmanagement\\restaurantmanagement\\domain\\entities\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5255AE18-3CFF-4E2F-AB26-216F5C7A3D92}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5255AE18-3CFF-4E2F-AB26-216F5C7A3D92}|Domain\\Domain.csproj|d:\\personal\\learning\\project\\resturantmanagement\\restaurantmanagement\\domain\\entities\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5255AE18-3CFF-4E2F-AB26-216F5C7A3D92}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -34,89 +50,164 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 9,
           "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
             {
               "$type": "Bookmark",
               "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
             },
             {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            },
+            {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Menu.cs",
-              "DocumentMoniker": "D:\\Self Learning\\Project Development\\ResturantManagement\\RestaurantManagement\\Domain\\Entities\\Menu.cs",
-              "RelativeDocumentMoniker": "Domain\\Entities\\Menu.cs",
-              "ToolTip": "D:\\Self Learning\\Project Development\\ResturantManagement\\RestaurantManagement\\Domain\\Entities\\Menu.cs",
-              "RelativeToolTip": "Domain\\Entities\\Menu.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAAAAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-05-01T07:38:03.345Z",
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Personal\\Learning\\Project\\ResturantManagement\\RestaurantManagement\\Presentation\\appsettings.json",
+              "RelativeDocumentMoniker": "Presentation\\appsettings.json",
+              "ToolTip": "D:\\Personal\\Learning\\Project\\ResturantManagement\\RestaurantManagement\\Presentation\\appsettings.json",
+              "RelativeToolTip": "Presentation\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-05-04T09:36:01.661Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "Item.cs",
-              "DocumentMoniker": "D:\\Self Learning\\Project Development\\ResturantManagement\\RestaurantManagement\\Domain\\Entities\\Item.cs",
-              "RelativeDocumentMoniker": "Domain\\Entities\\Item.cs",
-              "ToolTip": "D:\\Self Learning\\Project Development\\ResturantManagement\\RestaurantManagement\\Domain\\Entities\\Item.cs",
-              "RelativeToolTip": "Domain\\Entities\\Item.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAABMAAAAAAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-05-01T07:33:15.456Z",
-              "EditorCaption": ""
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "D:\\Personal\\Learning\\Project\\ResturantManagement\\RestaurantManagement\\Presentation\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "Presentation\\appsettings.Development.json",
+              "ToolTip": "D:\\Personal\\Learning\\Project\\ResturantManagement\\RestaurantManagement\\Presentation\\appsettings.Development.json",
+              "RelativeToolTip": "Presentation\\appsettings.Development.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-05-04T09:35:59.605Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "ItemCategory.cs",
-              "DocumentMoniker": "D:\\Self Learning\\Project Development\\ResturantManagement\\RestaurantManagement\\Domain\\Entities\\ItemCategory.cs",
-              "RelativeDocumentMoniker": "Domain\\Entities\\ItemCategory.cs",
-              "ToolTip": "D:\\Self Learning\\Project Development\\ResturantManagement\\RestaurantManagement\\Domain\\Entities\\ItemCategory.cs",
-              "RelativeToolTip": "Domain\\Entities\\ItemCategory.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAABAAAA",
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\Personal\\Learning\\Project\\ResturantManagement\\RestaurantManagement\\Presentation\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Presentation\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "D:\\Personal\\Learning\\Project\\ResturantManagement\\RestaurantManagement\\Presentation\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Presentation\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAA/AAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-05-01T07:30:48.579Z",
-              "EditorCaption": ""
+              "WhenOpened": "2024-05-04T09:35:46.882Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Waiter.cs",
+              "DocumentMoniker": "D:\\Personal\\Learning\\Project\\ResturantManagement\\RestaurantManagement\\Domain\\Entities\\Waiter.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Waiter.cs",
+              "ToolTip": "D:\\Personal\\Learning\\Project\\ResturantManagement\\RestaurantManagement\\Domain\\Entities\\Waiter.cs",
+              "RelativeToolTip": "Domain\\Entities\\Waiter.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-04T08:18:38.387Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
               "Title": "Table.cs",
-              "DocumentMoniker": "D:\\Self Learning\\Project Development\\ResturantManagement\\RestaurantManagement\\Domain\\Entities\\Table.cs",
+              "DocumentMoniker": "D:\\Personal\\Learning\\Project\\ResturantManagement\\RestaurantManagement\\Domain\\Entities\\Table.cs",
               "RelativeDocumentMoniker": "Domain\\Entities\\Table.cs",
-              "ToolTip": "D:\\Self Learning\\Project Development\\ResturantManagement\\RestaurantManagement\\Domain\\Entities\\Table.cs",
+              "ToolTip": "D:\\Personal\\Learning\\Project\\ResturantManagement\\RestaurantManagement\\Domain\\Entities\\Table.cs",
               "RelativeToolTip": "Domain\\Entities\\Table.cs",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAqAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-05-01T07:19:27.704Z",
-              "EditorCaption": ""
+              "WhenOpened": "2024-05-04T08:18:33.431Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Supplier.cs",
+              "DocumentMoniker": "D:\\Personal\\Learning\\Project\\ResturantManagement\\RestaurantManagement\\Domain\\Entities\\Supplier.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Supplier.cs",
+              "ToolTip": "D:\\Personal\\Learning\\Project\\ResturantManagement\\RestaurantManagement\\Domain\\Entities\\Supplier.cs",
+              "RelativeToolTip": "Domain\\Entities\\Supplier.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-04T08:18:31.236Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Menu.cs",
+              "DocumentMoniker": "D:\\Personal\\Learning\\Project\\ResturantManagement\\RestaurantManagement\\Domain\\Entities\\Menu.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Menu.cs",
+              "ToolTip": "D:\\Personal\\Learning\\Project\\ResturantManagement\\RestaurantManagement\\Domain\\Entities\\Menu.cs",
+              "RelativeToolTip": "Domain\\Entities\\Menu.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-04T08:18:28.91Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "Waiter.cs",
-              "DocumentMoniker": "D:\\Self Learning\\Project Development\\ResturantManagement\\RestaurantManagement\\Domain\\Entities\\Waiter.cs",
-              "RelativeDocumentMoniker": "Domain\\Entities\\Waiter.cs",
-              "ToolTip": "D:\\Self Learning\\Project Development\\ResturantManagement\\RestaurantManagement\\Domain\\Entities\\Waiter.cs",
-              "RelativeToolTip": "Domain\\Entities\\Waiter.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAAAAAA",
+              "Title": "ItemCategory.cs",
+              "DocumentMoniker": "D:\\Personal\\Learning\\Project\\ResturantManagement\\RestaurantManagement\\Domain\\Entities\\ItemCategory.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\ItemCategory.cs",
+              "ToolTip": "D:\\Personal\\Learning\\Project\\ResturantManagement\\RestaurantManagement\\Domain\\Entities\\ItemCategory.cs",
+              "RelativeToolTip": "Domain\\Entities\\ItemCategory.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-05-01T07:14:09.24Z",
-              "EditorCaption": ""
+              "WhenOpened": "2024-05-04T08:18:23.677Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
-              "Title": "COA.cs",
-              "DocumentMoniker": "D:\\Self Learning\\Project Development\\ResturantManagement\\RestaurantManagement\\Domain\\Entities\\COA.cs",
-              "RelativeDocumentMoniker": "Domain\\Entities\\COA.cs",
-              "ToolTip": "D:\\Self Learning\\Project Development\\ResturantManagement\\RestaurantManagement\\Domain\\Entities\\COA.cs",
-              "RelativeToolTip": "Domain\\Entities\\COA.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAAAAAA",
+              "Title": "Customer.cs",
+              "DocumentMoniker": "D:\\Personal\\Learning\\Project\\ResturantManagement\\RestaurantManagement\\Domain\\Entities\\Customer.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Customer.cs",
+              "ToolTip": "D:\\Personal\\Learning\\Project\\ResturantManagement\\RestaurantManagement\\Domain\\Entities\\Customer.cs",
+              "RelativeToolTip": "Domain\\Entities\\Customer.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-05-01T01:35:01.165Z",
-              "EditorCaption": ""
+              "WhenOpened": "2024-05-04T08:18:17.286Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Item.cs",
+              "DocumentMoniker": "D:\\Personal\\Learning\\Project\\ResturantManagement\\RestaurantManagement\\Domain\\Entities\\Item.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Item.cs",
+              "ToolTip": "D:\\Personal\\Learning\\Project\\ResturantManagement\\RestaurantManagement\\Domain\\Entities\\Item.cs",
+              "RelativeToolTip": "Domain\\Entities\\Item.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-04T08:18:08.109Z"
             }
           ]
         }

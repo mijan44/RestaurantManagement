@@ -45,24 +45,19 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\mijan\\.nuget\\packages\\": {},
-    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
+    "C:\\Users\\munsi\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\Self Learning\\Project Development\\ResturantManagement\\RestaurantManagement\\Infrastructure\\Infrastructure.csproj",
+      "projectUniqueName": "D:\\Personal\\Learning\\Project\\ResturantManagement\\RestaurantManagement\\Infrastructure\\Infrastructure.csproj",
       "projectName": "Infrastructure",
-      "projectPath": "D:\\Self Learning\\Project Development\\ResturantManagement\\RestaurantManagement\\Infrastructure\\Infrastructure.csproj",
-      "packagesPath": "C:\\Users\\mijan\\.nuget\\packages\\",
-      "outputPath": "D:\\Self Learning\\Project Development\\ResturantManagement\\RestaurantManagement\\Infrastructure\\obj\\",
+      "projectPath": "D:\\Personal\\Learning\\Project\\ResturantManagement\\RestaurantManagement\\Infrastructure\\Infrastructure.csproj",
+      "packagesPath": "C:\\Users\\munsi\\.nuget\\packages\\",
+      "outputPath": "D:\\Personal\\Learning\\Project\\ResturantManagement\\RestaurantManagement\\Infrastructure\\obj\\",
       "projectStyle": "PackageReference",
-      "fallbackFolders": [
-        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
-      ],
       "configFilePaths": [
-        "C:\\Users\\mijan\\AppData\\Roaming\\NuGet\\NuGet.Config",
-        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+        "C:\\Users\\munsi\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
       "originalTargetFrameworks": [
@@ -70,15 +65,14 @@
       ],
       "sources": {
         "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-        "C:\\Program Files\\dotnet\\library-packs": {},
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {
         "net8.0": {
           "targetAlias": "net8.0",
           "projectReferences": {
-            "D:\\Self Learning\\Project Development\\ResturantManagement\\RestaurantManagement\\Application\\Application.csproj": {
-              "projectPath": "D:\\Self Learning\\Project Development\\ResturantManagement\\RestaurantManagement\\Application\\Application.csproj"
+            "D:\\Personal\\Learning\\Project\\ResturantManagement\\RestaurantManagement\\Application\\Application.csproj": {
+              "projectPath": "D:\\Personal\\Learning\\Project\\ResturantManagement\\RestaurantManagement\\Application\\Application.csproj"
             }
           }
         }
@@ -113,7 +107,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.202/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.204/PortableRuntimeIdentifierGraph.json"
       }
     }
   }
