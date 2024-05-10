@@ -1,4 +1,5 @@
 ﻿using Microsoft.Extensions.Configuration;
+using Microsoft.IdentityModel.Tokens;
 using System;
 using System.Collections.Generic;
 using System.IdentityModel.Tokens.Jwt;
@@ -13,7 +14,16 @@ namespace Application.Helper
     {
         public static JwtSecurityToken GenerateJwtToken(IConfiguration configuration, List<Claim> claims)
         {
-            var key = 
+            var key = Encoding.UTF8.GetBytes(configuration[AppConfigs.InternalIdServer.Secret]);
+            var authSigningKey = new SymmetricSecurityKey(key);
+            var token = new JwtSecurityToken(
+                configuration[AppConfigs.InternalIdServer.ValidIssuer],
+                configuration[AppConfigs.InternalIdServer.ValidAudience],
+                expires: DateTime.Now.AddDays(1),
+                claims:claims,
+                signingCredentials: new SigningCredentials(authSigningKey,SecurityAlgorithms.HmacSha256)
+                );
+            return token;
         }
     }
 }
