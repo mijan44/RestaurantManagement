@@ -13,3 +13,10 @@
 /RestaurantManagement/Presentation/obj/Debug/net8.0/apphost.exe
 /RestaurantManagement/Presentation/obj/Debug/net8.0/Presentation.assets.cache
 /RestaurantManagement/Presentation/obj/Debug/net8.0/Presentation.csproj.FileListAbsolute.txt
+/RestaurantManagement/.vs/RestaurantManagement/DesignTimeBuild/.dtbcache.v2
+/RestaurantManagement/Application/obj/Application.csproj.nuget.dgspec.json
+/RestaurantManagement/Application/obj/project.assets.json
+/RestaurantManagement/Infrastructure/obj/Infrastructure.csproj.nuget.dgspec.json
+/RestaurantManagement/Infrastructure/obj/project.assets.json
+/RestaurantManagement/Presentation/obj/Presentation.csproj.nuget.dgspec.json
+/RestaurantManagement/Presentation/obj/project.assets.json
