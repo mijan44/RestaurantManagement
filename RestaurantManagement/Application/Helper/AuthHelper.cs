@@ -25,5 +25,34 @@ namespace Application.Helper
                 );
             return token;
         }
+        public static JwtSecurityToken ValidateJwtToken(IConfiguration configuration,string token)
+        {
+            var key = Encoding.UTF8.GetBytes(configuration[AppConfigs.InternalIdServer.Secret]);
+            var authSigningKey = new SymmetricSecurityKey(key);
+            var issuer = configuration[AppConfigs.InternalIdServer.ValidIssuer];
+            var audience = configuration[AppConfigs.InternalIdServer.ValidAudience];
+            var tokenHandler = new JwtSecurityTokenHandler();
+
+            try
+            {
+                tokenHandler.ValidateToken(token, new TokenValidationParameters
+                {
+                    RequireSignedTokens = true,
+                    ValidateLifetime = true,
+                    ValidateIssuerSigningKey = true,
+                    ValidateIssuer = true,
+                    ValidateAudience = true,
+                    ValidIssuer = issuer,
+                    IssuerSigningKey = authSigningKey,
+                    ClockSkew = TimeSpan.Zero,
+                }, out var validatedToken);
+                return validatedToken as JwtSecurityToken;
+            }
+            catch (Exception)
+            {
+
+                return null;
+            }
+        }
     }
 }
