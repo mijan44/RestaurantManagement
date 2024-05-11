@@ -1,0 +1,20 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/RestaurantManagement/.vs/ProjectEvaluation/restaurantmanagement.metadata.v7.bin
+/RestaurantManagement/.vs/ProjectEvaluation/restaurantmanagement.projects.v7.bin
+/RestaurantManagement/.vs/RestaurantManagement/DesignTimeBuild/.dtbcache.v2
+/RestaurantManagement/Application/obj/project.assets.json
+/RestaurantManagement/Application/obj/Application.csproj.nuget.g.props
+/RestaurantManagement/Application/obj/Application.csproj.nuget.dgspec.json
+/RestaurantManagement/.vs/RestaurantManagement/v17/.futdcache.v2
+/RestaurantManagement/Domain/obj/project.assets.json
+/RestaurantManagement/Domain/obj/Domain.csproj.nuget.g.props
+/RestaurantManagement/Domain/obj/Domain.csproj.nuget.dgspec.json
+/RestaurantManagement/Presentation/obj/project.assets.json
+/RestaurantManagement/Presentation/obj/Presentation.csproj.nuget.g.props
+/RestaurantManagement/Presentation/obj/Presentation.csproj.nuget.dgspec.json
+/RestaurantManagement/Infrastructure/obj/project.assets.json
+/RestaurantManagement/Infrastructure/obj/Infrastructure.csproj.nuget.g.props
+/RestaurantManagement/Infrastructure/obj/Infrastructure.csproj.nuget.dgspec.json
