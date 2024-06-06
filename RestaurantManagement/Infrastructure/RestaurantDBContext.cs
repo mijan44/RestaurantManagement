@@ -16,9 +16,11 @@ namespace Infrastructure
         }
 
         public DbSet<UserAuth> userAuths { get; set; }
+        public DbSet<Department> departments {  get; set; }
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
             modelBuilder.Entity<UserAuth>().ToTable("UserAuth");
+            modelBuilder.Entity<Department>().ToTable("Master_Department");
         }
     }
 }
