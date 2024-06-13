@@ -1,10 +1,7 @@
 ﻿using Application.Interfaces;
 using Domain.Entities;
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+using Microsoft.EntityFrameworkCore;
+
 
 namespace Infrastructure.Repository
 {
@@ -19,7 +16,40 @@ namespace Infrastructure.Repository
         public async Task AddDepartment(Department department)
         {
             _dbContext.Add(department);
-           await _dbContext.SaveChangesAsync();
+            await _dbContext.SaveChangesAsync();
         }
+
+        public async Task DeleteDepartment(int id)
+        {
+
+            var department = await _dbContext.departments.FindAsync(id);
+
+            _dbContext.departments.Remove(department);
+            await _dbContext.SaveChangesAsync();
+
+
+            //_dbContext.Remove(id);
+            //await _dbContext.SaveChangesAsync();
+        }
+
+        public async Task<List<Department>> GetAsync() => await _dbContext.departments.AsNoTracking().ToListAsync();
+
+        public async Task<Department> GetByIdAsync(int id)
+        {
+            var department = await _dbContext.departments.FindAsync(id);
+            return department;
+        }
+
+        public async Task UpdateDepartment(Department department)
+        {
+            var dept = await _dbContext.departments.FindAsync(department.DepartmentId);
+            dept.DepartmentCode = department.DepartmentCode;
+            dept.DepartmentName = department.DepartmentName;
+            //_dbContext.Update(department);
+            await _dbContext.SaveChangesAsync();
+        }
+
+
+
     }
 }

@@ -10,5 +10,11 @@ namespace Application.Interfaces
     public interface IDepartmentService
     {
         Task AddDepartment(Department department);
+        Task UpdateDepartment(Department department);
+        Task DeleteDepartment(int id);
+        Task<List<Department>> GetAsync();
+        Task<Department> GetByIdAsync(int id);
+
+
     }
 }
