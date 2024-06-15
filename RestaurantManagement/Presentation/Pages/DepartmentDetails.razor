@@ -1,0 +1,109 @@
+﻿@page "/departmentDetails"
+
+@using Application.Interfaces
+@using Domain.Entities
+@inject IDepartmentService dep
+@inject NavigationManager Navigation
+
+<PageTitle>Department</PageTitle>
+
+<div class="row">
+    <div class="col-lg-6">
+        <EditForm Model="@department" OnValidSubmit="@Save">
+            <DataAnnotationsValidator />
+            <ValidationSummary />
+
+            <div class="form-group">
+                <label for="departmentCode">Department Code</label>
+                <InputText id="departmentCode" class="form-control" @bind-Value="department.DepartmentCode" />
+                <ValidationMessage For="() => department.DepartmentCode" />
+            </div>
+
+            <div class="form-group">
+                <label for="departmentName">Department Name</label>
+                <InputText id="departmentName" class="form-control" @bind-Value="department.DepartmentName" />
+                <ValidationMessage For="() => department.DepartmentName" />
+            </div>
+
+            <button class="btn btn-primary mt-3" type="submit">@buttonText</button>
+        </EditForm>
+    </div>
+</div>
+
+<div class="row">
+    <div class="col-lg-12">
+        <h3>Department List</h3>
+
+        @if (departments == null)
+        {
+            <p><em>Loading...</em></p>
+        }
+        else
+        {
+            <table class="table table-striped">
+                <thead>
+                    <tr>
+                        <th>Department Code</th>
+                        <th>Department Name</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var dept in departments)
+                    {
+                        <tr>
+                            <td>@dept.DepartmentCode</td>
+                            <td>@dept.DepartmentName</td>
+                            <td>
+                                <button class="btn btn-primary" @onclick="() => EditDepartment(dept)">Edit</button>
+                                <button class="btn btn-danger" @onclick="() => DeleteDepartment(dept.DepartmentId)">Delete</button>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        }
+    </div>
+</div>
+
+@code {
+    private Department department = new();
+    private List<Department> departments;
+    private string buttonText = "Save";
+
+    protected override async Task OnInitializedAsync()
+    {
+        departments = await dep.GetAsync();
+    }
+
+    private async Task Save()
+    {
+        if (buttonText == "Update")
+        {
+            await dep.UpdateDepartment(department);
+
+        }
+        else
+        {
+            await dep.AddDepartment(department);
+        }
+
+        department = new Department(); // Reset the form
+        buttonText = "Save";
+        departments = await dep.GetAsync(); // Refresh the department list
+        StateHasChanged();
+    }
+
+    private void EditDepartment(Department dept)
+    {
+        department = dept;
+        buttonText = "Update";
+    }
+
+    private async Task DeleteDepartment(int id)
+    {
+        await dep.DeleteDepartment(id);
+        departments = await dep.GetAsync(); // Refresh the department list
+        StateHasChanged();
+    }
+}

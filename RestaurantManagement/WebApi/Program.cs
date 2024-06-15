@@ -12,6 +12,8 @@ using System.Text;
 var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddScoped<IDepartmentService, DepartmentService>();
 builder.Services.AddScoped<IDepartmentRepository, DepartmentRepository>();
+builder.Services.AddScoped<IWaiterService, WaiterService>();
+builder.Services.AddScoped<IWaiterRepository, WaiterRepository>();
 
 
 builder.Services.AddDbContext<RestaurantDBContext>(options =>
@@ -64,6 +66,7 @@ if (app.Environment.IsDevelopment())
 }
 
 app.UseHttpsRedirection();
+
 app.UseCors(option => option.WithOrigins("https://localhost:7192").AllowAnyMethod().AllowAnyHeader());
 
 app.UseAuthorization();

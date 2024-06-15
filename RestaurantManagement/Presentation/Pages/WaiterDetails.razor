@@ -1,0 +1,111 @@
+﻿@page "/waiterDetails"
+
+@using Application.Interfaces
+@using Domain.Entities
+@inject IWaiterService wai
+@inject NavigationManager Navigation
+
+
+<PageTitle>Waiter</PageTitle>
+
+<div class="row">
+    <div class="col-lg-6">
+        <EditForm Model="@waiter" OnValidSubmit="@Save">
+            <DataAnnotationsValidator />
+            <ValidationSummary />
+
+            <div class="form-group">
+                <label for="waiterCode">Waiter Code</label>
+                <InputText id="waiterCode" class="form-control" @bind-Value="waiter.WaiterCode" />
+                <ValidationMessage For="() => waiter.WaiterCode" />
+            </div>
+
+            <div class="form-group">
+                <label for="waiterName">Department Name</label>
+                <InputText id="waiterName" class="form-control" @bind-Value="waiter.WaiterName" />
+                <ValidationMessage For="() => waiter.WaiterName" />
+            </div>
+
+            <button class="btn btn-primary mt-3" type="submit">@buttonText</button>
+        </EditForm>
+    </div>
+</div>
+
+<div class="row">
+    <div class="col-lg-12">
+        <h3>Waiter List</h3>
+
+        @if (waiters == null)
+        {
+            <p><em>Loading...</em></p>
+        }
+        else
+        {
+            <table class="table table-striped">
+                <thead>
+                    <tr>
+                        <th>Waiter Code</th>
+                        <th>Waiter Name</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var wait in waiters)
+                    {
+                        <tr>
+                            <td>@wait.WaiterCode</td>
+                            <td>@wait.WaiterName</td>
+                            <td>
+                                <button class="btn btn-primary" @onclick="() => EditWaiter(wait)">Edit</button>
+                                <button class="btn btn-danger" @onclick="() => DeleteWaiter(wait.WaiterId)">Delete</button>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        }
+    </div>
+</div>
+
+@code {
+    private Waiter waiter = new();
+    private List<Waiter> waiters;
+    private string buttonText = "Save";
+
+    protected override async Task OnInitializedAsync()
+    {
+        waiters = await wai.GetWaiterAsync();
+    }
+
+    private async Task Save()
+    {
+        if (buttonText==null)
+        {
+            await wai.UpdateWaiter(waiter);
+            
+        }
+        else
+        {
+            await wai.AddWaiter(waiter);
+        }
+
+        waiter = new Waiter(); // Reset the form
+        buttonText = "Save";
+        waiters = await wai.GetWaiterAsync(); // Refresh the department list
+        StateHasChanged();
+    }
+
+    private void EditWaiter(Waiter wait)
+    {
+        waiter = wait;
+        buttonText = "Update";
+    }
+
+    private async Task DeleteWaiter(int id)
+    {
+        await wai.DeleteWaiter(id);
+        waiters = await wai.GetWaiterAsync();
+        StateHasChanged();
+    }
+
+}

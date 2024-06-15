@@ -56,7 +56,7 @@ namespace WebApi.Controllers
         [HttpPut]
         public async Task<IActionResult> Update(Department department)
         {
-            if(!ModelState.IsValid)
+            if (!ModelState.IsValid)
             {
                 return BadRequest(ModelState);
             }

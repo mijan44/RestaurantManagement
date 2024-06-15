@@ -13,7 +13,7 @@ namespace Presentation.Services
         }
         public async Task AddDepartment(Department department)
         {
-            var data = await _httpClient.PostAsJsonAsync("api/department", department);
+            var data = await _httpClient.PostAsJsonAsync("api/department",department);
         }
 
         public async Task DeleteDepartment(int id)
@@ -32,7 +32,7 @@ namespace Presentation.Services
 
         public async Task UpdateDepartment(Department department)
         {
-            await _httpClient.PutAsJsonAsync("api/department", department);
+            await _httpClient.PutAsJsonAsync("api/department",department);
         }
 
     }
