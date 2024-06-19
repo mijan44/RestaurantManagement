@@ -1,18 +1,19 @@
 ﻿using System;
 using System.Collections.Generic;
-using System.Linq;
-using System.Reflection.Emit;
-using System.Text;
-using System.Threading.Tasks;
+using System.ComponentModel.DataAnnotations.Schema;
+using System.ComponentModel.DataAnnotations;
+
 
 namespace Domain.Entities
 {
     public class Table
     {
+        [DatabaseGenerated(DatabaseGeneratedOption.Identity)]
+        [Key]
         public int TableId { get; set; }
-        public int TableCode { get; set; }
+        public string TableCode { get; set; }
         public string TableName { get; set; }
-        public int Active { get; set; }
+        public bool Active { get; set; } = false;
 
     }
 }

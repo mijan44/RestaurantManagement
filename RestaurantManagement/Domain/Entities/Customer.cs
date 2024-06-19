@@ -20,4 +20,4 @@ namespace Domain.Entities
         public string? MaritalStaus { get; set; }
         public decimal Credit { get; set; }
     }
-}
+} 
