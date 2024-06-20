@@ -18,6 +18,18 @@ namespace Infrastructure.Repository
         }
         public async Task AddTable(Table table)
         {
+            var existingTable = _dbContext.tables.FirstOrDefault(t => t.TableCode == table.TableCode || t.TableName == table.TableName);
+            if (existingTable != null)
+            {
+                if (!existingTable.Active)
+                {
+                    existingTable.Active = true;
+                    _dbContext.Update(existingTable);
+                    await _dbContext.SaveChangesAsync();
+                    return;
+                }
+               
+            }
             _dbContext.Add(table);
             await _dbContext.SaveChangesAsync();
         }

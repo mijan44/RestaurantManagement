@@ -21,7 +21,7 @@
             </div>
 
             <div class="form-group">
-                <label for="waiterName">Department Name</label>
+                <label for="waiterName">Waiter Name</label>
                 <InputText id="waiterName" class="form-control" @bind-Value="waiter.WaiterName" />
                 <ValidationMessage For="() => waiter.WaiterName" />
             </div>
@@ -79,10 +79,14 @@
 
     private async Task Save()
     {
-        if (buttonText==null)
+        // if (buttonText==null)
+        // {
+        //     await wai.UpdateWaiter(waiter);
+
+        // }
+        if (waiter.WaiterId != null)
         {
             await wai.UpdateWaiter(waiter);
-            
         }
         else
         {

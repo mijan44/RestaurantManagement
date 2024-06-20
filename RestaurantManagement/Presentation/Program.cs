@@ -11,6 +11,7 @@ builder.RootComponents.Add<HeadOutlet>("head::after");
 builder.Services.AddScoped<IDepartmentService, DepartmentService>();
 builder.Services.AddScoped<IDepartmentService, DeptService>();
 builder.Services.AddScoped<IWaiterService, ClientWaiterService>();
+builder.Services.AddScoped<ITableService, ClientTableService>();
 
 
 
