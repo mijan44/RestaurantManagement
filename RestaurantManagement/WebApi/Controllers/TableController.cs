@@ -42,7 +42,7 @@ namespace WebApi.Controllers
             {
                 TableCode = tableRequest.TableCode,
                 TableName = tableRequest.TableName,
-                Active = true,
+                Active = true
             };
 
 

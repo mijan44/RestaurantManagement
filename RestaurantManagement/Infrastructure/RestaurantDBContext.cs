@@ -15,6 +15,7 @@ namespace Infrastructure
         public DbSet<Department> departments {  get; set; }
         public DbSet<Waiter> waiters { get; set; }
         public DbSet<Table> tables { get; set; }
+        public DbSet<ItemCategory> itemCategories { get; set; }
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
             modelBuilder.Entity<UserAuth>().HasNoKey();
@@ -22,6 +23,7 @@ namespace Infrastructure
             modelBuilder.Entity<Department>().ToTable("Master_Department");
             modelBuilder.Entity<Waiter>().ToTable("Master_Waiter");
             modelBuilder.Entity<Table>().ToTable("Master_Table");
+            modelBuilder.Entity<ItemCategory>().ToTable("Master_ItemCategory");
         }
     }
 }

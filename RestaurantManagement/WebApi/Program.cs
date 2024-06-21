@@ -16,6 +16,8 @@ builder.Services.AddScoped<IWaiterService, WaiterService>();
 builder.Services.AddScoped<IWaiterRepository, WaiterRepository>();
 builder.Services.AddScoped<ITableService, TableService>();
 builder.Services.AddScoped<ITableRepository, TableRepository>();
+builder.Services.AddScoped<IItemCategoryService, ItemCategoryService>();
+builder.Services.AddScoped<IItemCategoryRepository, ItemCategoryRepository>();
 
 
 builder.Services.AddDbContext<RestaurantDBContext>(options =>
