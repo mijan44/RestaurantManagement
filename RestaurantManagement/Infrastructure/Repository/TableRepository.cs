@@ -23,6 +23,7 @@ namespace Infrastructure.Repository
             {
                 if (!existingTable.Active)
                 {
+                    
                     existingTable.Active = true;
                     _dbContext.Update(existingTable);
                     await _dbContext.SaveChangesAsync();

@@ -71,7 +71,7 @@ namespace WebApi.Controllers
 
         }
 
-        [HttpDelete]
+        [HttpDelete("{id}")]
         public async Task<IActionResult> Delete(int id)
         {
             var existingCategory = await _categoryService.GetItemCategoryByIdAsync(id);

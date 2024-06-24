@@ -21,11 +21,17 @@ namespace Infrastructure.Repository
             var existingItemCategory = _dbContext.itemCategories.FirstOrDefault(c => c.CategoryCode == itemCategory.CategoryCode || c.CategoryName == itemCategory.CategoryName);
             if (existingItemCategory != null)
             {
+                existingItemCategory.CategoryCode = itemCategory.CategoryCode;
+                existingItemCategory.CategoryName = itemCategory.CategoryName;
                 existingItemCategory.Active = true;
+               
                 _dbContext.Update(existingItemCategory);
                 await _dbContext.SaveChangesAsync();
                 return;
             }
+            //var itemcategories = new ItemCategory();
+            //itemcategories.CategoryCode = itemCategory.CategoryCode;
+            //itemcategories.CategoryName = itemCategory.CategoryName;
             _dbContext.Add(itemCategory);
             await _dbContext.SaveChangesAsync();
         }
@@ -50,9 +56,11 @@ namespace Infrastructure.Repository
 
         public async Task UpdateItemCategory(ItemCategory itemCategory)
         {
+            
             var categoryRequest = await _dbContext.itemCategories.FindAsync(itemCategory.CategoryId);
             categoryRequest.CategoryCode = itemCategory.CategoryCode;   
             categoryRequest.CategoryName = itemCategory.CategoryName;
+           
             await _dbContext.SaveChangesAsync();
         }
     }

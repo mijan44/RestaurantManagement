@@ -1,124 +1,4 @@
-﻿@* @page "/tableDetails"
-
-@using Application.Interfaces
-@using Domain.Entities
-@inject ITableService tab
-@inject NavigationManager Navigation
-
-
-<PageTitle>Table</PageTitle>
-
-<div class="row">
-    <div class="col-lg-6">
-        <EditForm Model="@table" OnValidSubmit="@Save">
-            <DataAnnotationsValidator />
-            <ValidationSummary />
-
-            <div class="form-group">
-                <label for="tableCode">Table Code</label>
-                <InputText id="tableCode" class="form-control" @bind-Value="table.TableCode" />
-                <ValidationMessage For="() => table.TableCode" />
-            </div>
-
-            <div class="form-group">
-                <label for="tableName">Table Name</label>
-                <InputText id="tableName" class="form-control" @bind-Value="table.TableName" />
-                <ValidationMessage For="() => table.TableName" />
-            </div>
-
-            <button class="btn btn-primary mt-3" type="submit">@buttonText</button>
-        </EditForm>
-    </div>
-</div>
-
-<div class="row">
-    <div class="col-lg-12">
-        <h3>Table List</h3>
-
-        @if (tables == null)
-        {
-            <p><em>Loading...</em></p>
-        }
-        else
-        {
-            <table class="table table-striped">
-                <thead>
-                    <tr>
-                        <th>Table Code</th>
-                        <th>Table Name</th>
-                        <th>Actions</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    @foreach (var tabs in tables)
-                    {
-                        <tr>
-                            <td>@tabs.TableCode</td>
-                            <td>@tabs.TableName</td>
-                            <td>
-                                <button class="btn btn-primary" @onclick="() => EditTable(tabs)">Edit</button>
-                                <button class="btn btn-danger" @onclick="() => DeleteTable(tabs.TableId)">Delete</button>
-                            </td>
-                        </tr>
-                    }
-                </tbody>
-            </table>
-        }
-    </div>
-</div>
-
-
-@code {
-    private Table table = new();
-    private List<Table> tables;
-    private string buttonText = "Save";
-
-    protected override async Task OnInitializedAsync()
-    {
-        tables = (await tab.GetTableAsync()).Where(t => t.Active == true).ToList();
-    }
-
-    private async Task Save()
-    {
-        if (buttonText == null)
-        {
-            await tab.UpdateTable(table);
-
-        }
-        // if (table.TableId != null)
-        // {
-        //     await tab.UpdateTable(table);
-        // }
-        else
-        {
-            await tab.AddTable(table);
-        }
-
-        table = new Table(); // Reset the form
-        buttonText = "Save";
-        tables = await tab.GetTableAsync(); // Refresh the department list
-        StateHasChanged();
-    }
-
-    private void EditTable(Table tabs)
-    {
-        table = tabs;
-        buttonText = "Update";
-    }
-
-    private async Task DeleteTable(int id)
-    {
-        await tab.DeleteTable(id);
-        tables = (await tab.GetTableAsync()).Where(t => t.Active == true).ToList();
-        StateHasChanged();
-    }
-
-}
-
- *@
-
-
-
+﻿
 
 @page "/tableDetails"
 
@@ -248,3 +128,10 @@
         await tab.DeleteTable(id);
     }
 }
+
+
+
+
+
+
+
