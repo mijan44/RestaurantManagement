@@ -1,0 +1,195 @@
+﻿@page "/itemDetails"
+@using Application.Interfaces
+@using Domain.Entities
+@inject IItemService itemService
+@inject IItemCategoryService itemCategoryService
+@inject NavigationManager Navigation
+
+
+<PageTitle>Item Details</PageTitle>
+
+<div class="row">
+    <div class="col-lg-6">
+        <EditForm Model="@item" OnValidSubmit="@HandleValidSubmit">
+            <DataAnnotationsValidator />
+            <ValidationSummary />
+
+            <div class="form-group">
+                <label for="itemCode">Item Code</label>
+                <InputText id="itemCode" class="form-control" @bind-Value="item.ItemCode" />
+                <ValidationMessage For="() => item.ItemCode" />
+            </div>
+
+            <div class="form-group">
+                <label for="itemName">Item Name</label>
+                <InputText id="itemName" class="form-control" @bind-Value="item.ItemName" />
+                <ValidationMessage For="() => item.ItemName" />
+            </div>
+
+            <div class="form-group">
+                <label for="category">Category</label>
+                <InputSelect id="category" class="form-control" @bind-Value="item.CategoryId">
+                    <option value="">Select a category</option>
+                    @foreach (var cat in itemCategories)
+                    {
+                        <option value="@cat.CategoryId">@cat.CategoryName</option>
+                    }
+                </InputSelect>
+                <ValidationMessage For="() => item.CategoryId" />
+            </div>
+
+            <div class="form-group">
+                <label for="itemPrice">Item Price</label>
+                <InputNumber id="itemPrice" class="form-control" @bind-Value="item.ItemPrice" />
+                <ValidationMessage For="() => item.ItemPrice" />
+            </div>
+
+            <div class="form-group">
+                <label for="picture">Picture</label>
+                <InputFile id="picture" OnChange="@HandlePictureChange" />
+                @if (!string.IsNullOrEmpty(item.Picture))
+                {
+                    <img src="@item.Picture" alt="Item picture" class="img-thumbnail mt-2" style="max-width: 200px;" />
+                }
+            </div>
+
+            <button class="btn btn-primary mt-3" type="submit">@buttonText</button>
+        </EditForm>
+    </div>
+</div>
+
+<div class="row">
+    <div class="col-lg-12">
+        <h3>Item List</h3>
+
+        @if (items == null)
+        {
+            <p><em>Loading...</em></p>
+        }
+        else
+        {
+            <table class="table table-striped">
+                <thead>
+                    <tr>
+                        <th>Item Code</th>
+                        <th>Item Name</th>
+                        <th>Category</th>
+                        <th>Price</th>
+                        <th>Picture</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var itm in items)
+                    {
+                        <tr>
+                            <td>@itm.ItemCode</td>
+                            <td>@itm.ItemName</td>
+                            <td>@itemCategories.FirstOrDefault(c => c.CategoryId == itm.CategoryId)?.CategoryName</td>
+                            <td>@itm.ItemPrice</td>
+                            <td>
+                                @if (!string.IsNullOrEmpty(itm.Picture))
+                                {
+                                    <img src="@itm.Picture" alt="Item picture" class="img-thumbnail" style="max-width: 100px;" />
+                                }
+                            </td>
+                            <td>
+                                <button class="btn btn-primary" @onclick="() => EditItem(itm)">Edit</button>
+                                <button class="btn btn-danger" @onclick="() => ConfirmDeleteItem(itm.ItemId)">Delete</button>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        }
+    </div>
+</div>
+
+@code {
+    private Item item = new();
+    private List<Item> items;
+    private List<ItemCategory> itemCategories;
+    private string buttonText = "Save";
+    private string uploadPath = "uploads/";
+   
+
+    protected override async Task OnInitializedAsync()
+    {
+        await LoadItems();
+        await LoadItemCategories();
+    }
+
+    private async Task LoadItems()
+    {
+        items = (await itemService.GetItemAsync()).Where(i => i.Active == true).ToList();
+    }
+
+    private async Task LoadItemCategories()
+    {
+        itemCategories = await itemCategoryService.GetItemCategoryAsync();
+    }
+
+    private async Task HandleValidSubmit()
+    {
+        if (item.ItemId != 0) // Check if ItemId is not 0 for an existing item
+        {
+            await UpdateItem();
+        }
+        else
+        {
+            await SaveItem();
+        }
+
+        item = new Item(); // Reset the form
+        buttonText = "Save";
+        await LoadItems(); // Refresh the item list
+        StateHasChanged();
+    }
+
+    private async Task SaveItem()
+    {
+        await itemService.AddItem(item);
+    }
+
+    private async Task UpdateItem()
+    {
+        await itemService.UpdateItem(item);
+    }
+
+    private void EditItem(Item itm)
+    {
+        item = itm;
+        buttonText = "Update";
+    }
+
+    private async Task ConfirmDeleteItem(long id)
+    {
+        await DeleteItem(id);
+        await LoadItems(); // Refresh the item list
+        StateHasChanged();
+    }
+
+    private async Task DeleteItem(long id)
+    {
+        await itemService.DeleteItem(id);
+    }
+
+    private async Task HandlePictureChange(InputFileChangeEventArgs e)
+    {
+        var file = e.File;
+        var filePath = Path.Combine(uploadPath, file.Name);
+        
+        
+        item.Picture = filePath;
+
+        using (var fileStream = new FileStream(filePath, FileMode.Create))
+        {
+            await file.OpenReadStream().CopyToAsync(fileStream);
+        }
+    }
+}
+
+
+
+
+
